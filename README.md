@@ -89,3 +89,9 @@ npm test
 MIT
 
 详细设计（安全、快照、settle、iframe、ACL 等）：见 [docs/browser-control.md](docs/browser-control.md)。
+
+## 兼容性
+
+- DSH `0.2.2-rc.1` 及之后；**已在 0.3.0-rc.1 实测**：`chrome` 工具正常注册，`status`
+  返回 `listening: true` 与扩展连接信息（扩展 0.1.36）。0.3.0 的工具注册表改造只换了
+  根路由，`ctx.tools.register` / `tools/pre-execute` 契约未变。
